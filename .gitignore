@@ -1,0 +1,11 @@
+.env
+__pycache__
+bin
+lib
+lib64
+GROW
+GROW.zip
+db_chroma
+test_GROW
+query_data_cloud.py
+pyvenv.cfg

@@ -1,0 +1,13 @@
+chromadb
+langchain
+langchain-community
+transformers
+sentence-transformers
+accelerate
+jinja2
+torch
+tf-keras
+einops
+pypdf
+pytest
+dotenv
