@@ -1,3 +1,6 @@
+![GoGrow RAG Helper — nomic-embed-text-v1 + Mistral-7B-Instruct pipeline](assets/grow_helper.gif)
+*RAG pipeline: GoGrow docs → nomic-embed-text-v1 (ChromaDB) → Mistral-7B-Instruct → grounded answer.*
+
 In this project, I appplied the RAG framework to create a LLM based on the documentation from GoGrow by Epicor. This idea came as the result of me having trouble navigating through the web app, before deciding to create an LLM based on it rather than sifting through the documentation.
 
 ## Summary
